@@ -113,7 +113,11 @@ class RojV12FeaturesQaTest {
         val t0 = 1_000_000L
         RojProgressBadgeStore.recordMetadata(777L, RojMangaMetadata(likesCount = 153508L, pagesCount = 55), nowMs = t0)
         assertTrue(RojProgressBadgeStore.isMetadataFresh(777L, nowMs = t0 + 60_000L))
-        assertFalse(RojProgressBadgeStore.isMetadataFresh(777L, nowMs = t0 + 5 * 60_000L))
+        // Requests for cover metadata are spaced out to limit source traffic.
+        val expiry = t0 + 20 * 60_000L
+        assertTrue(RojProgressBadgeStore.isMetadataFresh(777L, nowMs = expiry - 1))
+        assertTrue(RojProgressBadgeStore.isMetadataFresh(777L, nowMs = expiry))
+        assertFalse(RojProgressBadgeStore.isMetadataFresh(777L, nowMs = expiry + 1))
 
         val json = RojProgressBadgeStore.exportJsonString()
         RojProgressBadgeStore.resetForTests()

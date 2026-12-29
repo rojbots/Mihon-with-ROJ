@@ -1,6 +1,6 @@
 # ROJ field guide
 
-[English walkthrough](https://rojbots.github.io/Mihon-with-ROJ/) · [الدليل المصوّر](https://rojbots.github.io/Mihon-with-ROJ/ar.html) · [Privacy](PRIVACY.md)
+[Offline illustrated handbook](https://github.com/rojbots/Mihon-with-ROJ/releases/latest/download/ROJ-26-Handbook.zip) · [الدليل المصوّر](GUIDE.ar.md) · [Privacy](PRIVACY.md)
 
 The guide is also bundled in More → Help. Screenshots below show the Arabic interface. Control positions mirror in left-to-right layouts.
 
