@@ -1,14 +1,14 @@
 # ROJ field guide
 
-[Offline illustrated handbook](https://github.com/rojbots/Mihon-with-ROJ/releases/latest/download/ROJ-26-Handbook.zip) · [الدليل المصوّر](GUIDE.ar.md) · [Privacy](PRIVACY.md)
+[Offline illustrated handbook](https://github.com/rojbots/Mihon-with-ROJ/releases/latest/download/ROJ-26-Handbook.zip) · [Arabic edition](GUIDE.ar.md) · [Privacy](PRIVACY.md)
 
-The guide is also bundled in More → Help. Screenshots below show the Arabic interface. Control positions mirror in left-to-right layouts.
+The guide is also bundled in More → Help. The screenshots show the English interface. In right-to-left layouts the controls are mirrored.
 
 ## First translation
 
 1. Open a chapter and tap the center to reveal the reader controls.
-2. Hold the translation icon next to Settings. A short tap switches the translator on or off.
-3. Select your engine and configure its account or download a compatible local model. Set the language and touch translation mode.
+2. Hold the translation icon, second from the right beside Settings. A short tap switches the translator on or off.
+3. Select your engine and configure its account or download a compatible local model. Under Language and translation choose a language. In Reading and processing, select Touch translation.
 4. Open Text selection and try a 450 ms hold. Return to the chapter, turn on the translator and press a line of text.
 
 | Reader controls | Translator settings | Select a line |
@@ -21,7 +21,7 @@ Use Hold and aim. Start below the text, drag the target to a line and release. I
 
 ## Use less space
 
-Choose Translator overlay → While working → Icon only. Set the position, size and opacity. Tap the status to expand the tools. Hold the translation icon in the bottom bar to reach settings even if the overlay is hidden.
+Choose **Translator overlay → While working**. Select **Status** as shown, or **Icon only** for the smallest indicator. Set the position, size and opacity. Tap the status to expand the tools. Hold the translation icon in the bottom bar to reach settings even if the overlay is hidden.
 
 ## Make the library yours
 
@@ -34,3 +34,7 @@ Set a background on the specific source card, inner screen or filter panel you w
 ## Ask for help
 
 If translation fails, check the selected engine, model download, language pair, connectivity and provider limits. Source failures can also mean a site is unavailable or requires sign-in. Include your ROJ version and the steps you took in a message to [91230bot@gmail.com](mailto:91230bot@gmail.com).
+
+Open **More → Support and contact** to prepare an email. You can leave device details off. Remove private information and API keys before sending.
+
+<img src="docs/images/contact.png" alt="Contact the developer and choose whether to include device details" width="280">

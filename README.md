@@ -4,7 +4,7 @@
   <p><strong>Your library. Your language. Your way to read.</strong></p>
   <p>Touch translation, smart shelves and illustrated themes for Android.</p>
   <p><a href="https://github.com/rojbots/Mihon-with-ROJ/releases/latest"><img alt="Download the signed APK" src="https://img.shields.io/badge/Download_APK-ARM64-70e6d2?style=for-the-badge"></a> <a href="https://github.com/rojbots/Mihon-with-ROJ/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/rojbots/Mihon-with-ROJ?style=for-the-badge&color=ffc694"></a></p>
-  <p><a href="README.ar.md"><strong>العربية</strong></a> · <a href="GUIDE.md">Illustrated guide</a> · <a href="https://github.com/rojbots/Mihon-with-ROJ/releases/latest/download/ROJ-26-Handbook.zip">Offline handbook</a> · <a href="mailto:91230bot@gmail.com">Contact ROJ</a></p>
+  <p><a href="README.ar.md">Arabic edition</a> · <a href="GUIDE.md">Illustrated guide</a> · <a href="https://github.com/rojbots/Mihon-with-ROJ/releases/latest/download/ROJ-26-Handbook.zip">Offline handbook</a> · <a href="mailto:91230bot@gmail.com">Contact ROJ</a></p>
 </div>
 
 **Mihon with ROJ** is an independent edition of [Mihon](https://github.com/mihonapp/mihon) developed by [ROJ](https://github.com/rojbots). It retains Mihon’s reader, library, tracking and backups. ROJ adds tools for translating as you read, finding related works and personalizing each collection.
@@ -19,7 +19,7 @@ Open a chapter and tap the middle of the page. **Hold the translation icon** in 
   <img src="docs/images/indicator.png" width="30%" alt="Translator overlay options">
 </div>
 
-The screenshots show Arabic controls in a test build. [Follow the illustrated walkthrough](GUIDE.md#first-translation) or open **More → Help** in the app. The built-in guide works offline.
+[Follow the illustrated walkthrough](GUIDE.md#first-translation) or open **More → Help** in the app. The built-in guide works offline.
 
 ## What ROJ adds
 

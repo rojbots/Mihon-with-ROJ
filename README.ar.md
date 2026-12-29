@@ -16,9 +16,9 @@
 5. ارجع إلى القارئ وانقر زر الترجمة مرة واحدة لتشغيله، ثم ثبّت إصبعك على السطر.
 
 <div align="center">
-  <img src="docs/images/indicator.png" width="30%" alt="تخصيص المؤشر">
-  <img src="docs/images/selection.png" width="30%" alt="اختيار الإيماءة">
-  <img src="docs/images/settings.png" width="30%" alt="إعدادات المترجم">
+  <img src="docs/images/ar/indicator.png" width="30%" alt="تخصيص المؤشر">
+  <img src="docs/images/ar/selection.png" width="30%" alt="اختيار الإيماءة">
+  <img src="docs/images/ar/settings.png" width="30%" alt="إعدادات المترجم">
 </div>
 
 إذا حجب إصبعك النص، اختر «ثبّت واسحب» واضغط أسفل السطر ثم حرّك المؤشر وارفع إصبعك. يمكنك فتح الدليل المصوّر دون إنترنت من «المزيد» ثم «المساعدة».
@@ -41,9 +41,9 @@
 | الإضافات | [مستودع إضافات روج](https://github.com/rojbots/roj-mihon-plugins) وحزم معالجة اختيارية. |
 
 <div align="center">
-  <img src="docs/images/contact.png" width="30%" alt="التواصل">
-  <img src="docs/images/templates.png" width="30%" alt="مقارنة بين القوالب الأربعة">
-  <img src="docs/images/card.png" width="30%" alt="قصّ خلفية البطاقة">
+  <img src="docs/images/ar/contact.png" width="30%" alt="التواصل">
+  <img src="docs/images/ar/templates.png" width="30%" alt="مقارنة بين القوالب الأربعة">
+  <img src="docs/images/ar/card.png" width="30%" alt="قصّ خلفية البطاقة">
 </div>
 
 ## التثبيت والخصوصية

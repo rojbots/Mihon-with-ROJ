@@ -13,7 +13,7 @@
 
 | شريط القارئ | إعدادات المترجم |
 | --- | --- |
-| <img src="docs/images/reader.png" width="290" alt="أيقونة الترجمة المضيئة في الشريط السفلي"> | <img src="docs/images/settings.png" width="290" alt="قائمة أقسام المترجم"> |
+| <img src="docs/images/ar/reader.png" width="290" alt="أيقونة الترجمة المضيئة في الشريط السفلي"> | <img src="docs/images/ar/settings.png" width="290" alt="قائمة أقسام المترجم"> |
 
 اختر «اللغة والترجمة» لتحديد المحرّك. إذا طلب المزوّد مفتاحًا، أضفه من إعداداته. للترجمة على الجهاز، نزّل نموذجًا متوافقًا من «الترجمة المحلية» قبل فصل الإنترنت.
 
@@ -23,7 +23,7 @@
 
 | تحديد النص | مؤشر المترجم |
 | --- | --- |
-| <img src="docs/images/selection.png" width="290" alt="مدة الضغط وحساسية الالتقاط"> | <img src="docs/images/indicator.png" width="290" alt="إعدادات المظهر وموضع المؤشر"> |
+| <img src="docs/images/ar/selection.png" width="290" alt="مدة الضغط وحساسية الالتقاط"> | <img src="docs/images/ar/indicator.png" width="290" alt="إعدادات المظهر وموضع المؤشر"> |
 
 | الحالة | ما يمكنك فعله |
 | --- | --- |
@@ -46,13 +46,13 @@
 
 | محرّر بطاقة المصدر | مقارنة القوالب |
 | --- | --- |
-| <img src="docs/images/card.png" width="290" alt="حدود قص بطاقة المصدر"> | <img src="docs/images/templates.png" width="290" alt="القوالب الأربعة"> |
+| <img src="docs/images/ar/card.png" width="290" alt="حدود قص بطاقة المصدر"> | <img src="docs/images/ar/templates.png" width="290" alt="القوالب الأربعة"> |
 
 افتح تخصيص البطاقة المطلوبة. اختر صورة أو GIF أو فيديو، واسحب داخل المعاينة وقرّب بإصبعين. اضبط التعتيم بحيث يبقى النص مقروءًا ثم احفظ. يمكنك تخصيص خلفية الأعمال ولوحة الفلاتر بشكل مستقل.
 
 ## ٥. طلب المساعدة
 
-<img src="docs/images/contact.png" width="280" alt="شاشة الدعم والتواصل">
+<img src="docs/images/ar/contact.png" width="280" alt="شاشة الدعم والتواصل">
 
 من «المزيد ← الدعم والتواصل» اختر نوع الرسالة ثم افتح البريد. أضف خطوات المشكلة، وراجع أي صور سترفقها. لا ترسل مفاتيح المزوّدين أو بيانات حساباتك. عنوان التواصل هو [91230bot@gmail.com](mailto:91230bot@gmail.com).
 

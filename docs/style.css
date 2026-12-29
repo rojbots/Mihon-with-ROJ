@@ -57,3 +57,6 @@ details p{margin-top:10px}
 .fingerprint{display:block;border-radius:12px;padding:14px;background:#0a0e10;overflow-wrap:anywhere;font-size:13px;color:var(--gold);direction:ltr}
 footer{font-size:14px;color:var(--muted);padding-bottom:45px}
 @media(max-width:740px){.hero{grid-template-columns:1fr;gap:20px;padding:30px 0}.hero .art{display:none}.tutorial{grid-template-columns:1fr;gap:38px}.hero p{font-size:17px}section{padding-block:30px}nav{gap:13px}article{padding:19px}.links{gap:7px}.links a{font-size:14px}header{gap:14px}}
+
+html[lang=en] .hint:after{content:'↘'}
+html[lang=en] .hint{inset:auto 11% 12%}

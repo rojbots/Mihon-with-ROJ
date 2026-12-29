@@ -25,7 +25,6 @@ fun openRojGuide(context: Context, section: String = "start") {
 class RojGuideActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = if (resources.configuration.locales[0].language == "ar") "ar" else "index"
         val section = intent.getStringExtra("section")?.takeIf { it.matches(Regex("[a-z-]+")) } ?: "start"
         val browser = WebView(this).apply {
             settings.allowFileAccess = false
@@ -47,7 +46,7 @@ class RojGuideActivity : ComponentActivity() {
                     return true
                 }
             }
-            loadUrl("file:///android_asset/$page.html#$section")
+            loadUrl("file:///android_asset/index.html#$section")
         }
         onBackPressedDispatcher.addCallback(this) {
             if (browser.canGoBack()) browser.goBack() else finish()
