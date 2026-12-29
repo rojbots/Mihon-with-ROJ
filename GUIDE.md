@@ -1,0 +1,36 @@
+# ROJ field guide
+
+[English walkthrough](https://rojbots.github.io/Mihon-with-ROJ/) · [الدليل المصوّر](https://rojbots.github.io/Mihon-with-ROJ/ar.html) · [Privacy](PRIVACY.md)
+
+The guide is also bundled in More → Help. Screenshots below show the Arabic interface. Control positions mirror in left-to-right layouts.
+
+## First translation
+
+1. Open a chapter and tap the center to reveal the reader controls.
+2. Hold the translation icon next to Settings. A short tap switches the translator on or off.
+3. Select your engine and configure its account or download a compatible local model. Set the language and touch translation mode.
+4. Open Text selection and try a 450 ms hold. Return to the chapter, turn on the translator and press a line of text.
+
+| Reader controls | Translator settings | Select a line |
+| --- | --- | --- |
+| ![Reader controls](docs/images/reader.png) | ![Settings](docs/images/settings.png) | ![Gestures](docs/images/selection.png) |
+
+## When the text is small
+
+Use Hold and aim. Start below the text, drag the target to a line and release. Increase Nearby text if thin letters are missed. A quick two-finger selection is different from a two-finger hold, which opens editing. Keep the original visible when checking recognition.
+
+## Use less space
+
+Choose Translator overlay → While working → Icon only. Set the position, size and opacity. Tap the status to expand the tools. Hold the translation icon in the bottom bar to reach settings even if the overlay is hidden.
+
+## Make the library yours
+
+Set a background on the specific source card, inner screen or filter panel you want to change. Drag inside the preview and pinch to zoom. You can combine a media file with a themed frame.
+
+| Overlay | Card editor | Themes compared |
+| --- | --- | --- |
+| ![Indicator](docs/images/indicator.png) | ![Editor](docs/images/card.png) | ![Themes](docs/images/templates.png) |
+
+## Ask for help
+
+If translation fails, check the selected engine, model download, language pair, connectivity and provider limits. Source failures can also mean a site is unavailable or requires sign-in. Include your ROJ version and the steps you took in a message to [91230bot@gmail.com](mailto:91230bot@gmail.com).

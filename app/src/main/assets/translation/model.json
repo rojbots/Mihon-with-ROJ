@@ -1,0 +1,21 @@
+{
+  "id": "opus-en-ar-int8-v1",
+  "name": "OPUS-MT English \u2192 Arabic \u00b7 Helsinki-NLP",
+  "license": "CC BY 4.0",
+  "attribution": "Helsinki-NLP / OPUS-MT; ONNX conversion by onnx-community",
+  "revision": "d0118f36228ba00fb7ec2306ab5824fcd81e5c03",
+  "files": [
+    {
+      "name": "encoder_model_quantized.onnx",
+      "size": 51749190,
+      "sha256": "ebce26ed64f2d6efd09098f5752f283ae7bdf593114d8e2add769f51a395d91b",
+      "url": "https://huggingface.co/onnx-community/opus-mt-en-ar/resolve/d0118f36228ba00fb7ec2306ab5824fcd81e5c03/onnx/encoder_model_quantized.onnx"
+    },
+    {
+      "name": "decoder_model_merged_quantized.onnx",
+      "size": 187651988,
+      "sha256": "ae11f1426d824134ad3788bc44f09c7c8c42876c386bd7474cd181b262f82c89",
+      "url": "https://huggingface.co/onnx-community/opus-mt-en-ar/resolve/d0118f36228ba00fb7ec2306ab5824fcd81e5c03/onnx/decoder_model_merged_quantized.onnx"
+    }
+  ]
+}

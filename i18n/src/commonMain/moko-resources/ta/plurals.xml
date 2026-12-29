@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Additional interface strings for ROJ -->
+    <plurals name="lock_after_mins">
+        <item quantity="one">பிறகு %1$s நிமிடம்</item>
+        <item quantity="other">பிறகு %1$s நிமிடங்கள்</item>
+    </plurals>
+    <plurals name="relative_time">
+        <item quantity="one">நேற்று</item>
+        <item quantity="other">%1$d நாட்களுக்கு முன்பு</item>
+    </plurals>
+    <plurals name="upcoming_relative_time">
+        <item quantity="one">நாளை</item>
+        <item quantity="other">இல் %1$d நாட்கள்</item>
+    </plurals>
+    <plurals name="num_categories">
+        <item quantity="one">%d வகை</item>
+        <item quantity="other">%d வகைகள்</item>
+    </plurals>
+    <plurals name="next_unread_chapters">
+        <item quantity="one">அடுத்த படிக்காத அத்தியாயம்</item>
+        <item quantity="other">அடுத்து %d படிக்காத அத்தியாயங்கள்</item>
+    </plurals>
+    <plurals name="restore_completed_message">
+        <item quantity="one">முடிந்தது %1$s உடன் %2$s பிழை</item>
+        <item quantity="other">முடிந்தது %1$s உடன் %2$s பிழைகள்</item>
+    </plurals>
+    <plurals name="download_queue_summary">
+        <item quantity="one">%1$s மீதமுள்ள</item>
+        <item quantity="other">%1$s மீதமுள்ள</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">1 நாள்</item>
+        <item quantity="other">%d நாட்கள்</item>
+    </plurals>
+    <plurals name="pref_pages">
+        <item quantity="one">1 பக்கம்</item>
+        <item quantity="other">%1$s பக்கங்கள்</item>
+    </plurals>
+    <plurals name="missing_chapters">
+        <item quantity="one">காணவில்லை %1$s அத்தியாயம்</item>
+        <item quantity="other">காணவில்லை %1$s அத்தியாயங்கள்</item>
+    </plurals>
+    <plurals name="manga_num_chapters">
+        <item quantity="one">%1$s அத்தியாயம்</item>
+        <item quantity="other">%1$s அத்தியாயங்கள்</item>
+    </plurals>
+    <plurals name="download_amount">
+        <item quantity="one">அடுத்த அத்தியாயம்</item>
+        <item quantity="other">அடுத்து %d அத்தியாயங்கள்</item>
+    </plurals>
+    <plurals name="num_trackers">
+        <item quantity="one">%d கண்காணிப்பாளர்</item>
+        <item quantity="other">%d கண்காணிப்பாளர்கள்</item>
+    </plurals>
+    <plurals name="missing_chapters_warning">
+        <item quantity="one">ஸ்கிப்பிங் %d அத்தியாயம், மூலத்தை காணவில்லை அல்லது அது வடிகட்டப்பட்டுவிட்டது</item>
+        <item quantity="other">ஸ்கிப்பிங் %d அத்தியாயங்கள், ஒன்று அவற்றைக் காணவில்லை அல்லது அவை வடிகட்டப்பட்டுள்ளன</item>
+    </plurals>
+    <plurals name="notification_new_chapters_summary">
+        <item quantity="one">க்கு %d நுழைவு</item>
+        <item quantity="other">க்கு %d உள்ளீடுகள்</item>
+    </plurals>
+    <plurals name="notification_chapters_generic">
+        <item quantity="one">%1$d புதிய அத்தியாயம்</item>
+        <item quantity="other">%1$d புதிய அத்தியாயங்கள்</item>
+    </plurals>
+    <plurals name="notification_chapters_multiple_and_more">
+        <item quantity="one">அத்தியாயங்கள் %1$s மேலும் 1</item>
+        <item quantity="other">அத்தியாயங்கள் %1$s மற்றும் %2$d மேலும்</item>
+    </plurals>
+    <plurals name="update_check_notification_ext_updates">
+        <item quantity="one">நீட்டிப்பு புதுப்பிப்பு உள்ளது</item>
+        <item quantity="other">%d நீட்டிப்பு புதுப்பிப்புகள் உள்ளன</item>
+    </plurals>
+    <plurals name="num_repos">
+        <item quantity="one">%d கடை</item>
+        <item quantity="other">%d கடைகள்</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.migrateTitle">
+        <item quantity="one">இடம்பெயரும் %1$d நுழைவா?</item>
+        <item quantity="other">இடம்பெயரும் %1$d உள்ளீடுகள்?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.copyTitle">
+        <item quantity="one">நகலெடுக்கவும் %1$d நுழைவா?</item>
+        <item quantity="other">நகலெடுக்கவும் %1$d உள்ளீடுகள்?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.skipText">
+        <item quantity="one">ஒரு நுழைவு தவிர்க்கப்பட்டது</item>
+        <item quantity="other">%1$d உள்ளீடுகள் தவிர்க்கப்பட்டன</item>
+    </plurals>
+    <plurals name="notification_update_error">
+        <item quantity="one">%1$d மேம்படுத்தல் தோல்வியடைந்தது</item>
+        <item quantity="other">%1$d மேம்படுத்தல்கள் தோல்வியடைந்தன</item>
+    </plurals>
+</resources>

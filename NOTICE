@@ -1,0 +1,14 @@
+Mihon with ROJ
+Copyright © 2026 ROJ (@rojbots) for the ROJ additions.
+https://github.com/rojbots/Mihon-with-ROJ
+
+This distribution includes code from Mihon and Tachiyomi.
+Copyright © 2015 Javier Tomás
+Copyright © 2024 Mihon Open Source Project
+
+ROJ modified the Android application, reader, library, browse and settings
+screens, gallery, resources, updater, build configuration and documentation.
+Changes in this distribution are maintained separately from the upstream
+Mihon project. The upstream authors do not sponsor this edition.
+
+See CREDITS.md and licenses/ for third-party software, fonts and model notices.

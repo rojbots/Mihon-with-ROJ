@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="num_categories">
+        <item quantity="one">%d ምድብ</item>
+        <item quantity="other">%d ምድቦች</item>
+    </plurals>
+    <plurals name="lock_after_mins">
+        <item quantity="one">ከ %1$s ደቂቃ በኋላ</item>
+        <item quantity="other">ከ %1$s ደቂቃዎች በኋላ</item>
+    </plurals>
+    <plurals name="restore_completed_message">
+        <item quantity="one">ከ %2$s ስህተት ጋር በ %1$s ውስጥ ተከናውኗል</item>
+        <item quantity="other">ከ %2$s ስህተት ጋር በ %1$s ውስጥ ተከናውኗል</item>
+    </plurals>
+
+    <!-- Additional interface strings for ROJ -->
+    <plurals name="relative_time">
+        <item quantity="one">ትናንት</item>
+        <item quantity="other">%1$d ከቀናት በፊት</item>
+    </plurals>
+    <plurals name="upcoming_relative_time">
+        <item quantity="one">ነገ</item>
+        <item quantity="other">ውስጥ %1$d ቀናት</item>
+    </plurals>
+    <plurals name="next_unread_chapters">
+        <item quantity="one">ቀጣይ ያልተነበበ ምዕራፍ</item>
+        <item quantity="other">ቀጥሎ %d ያልተነበቡ ምዕራፎች</item>
+    </plurals>
+    <plurals name="download_queue_summary">
+        <item quantity="one">%1$s ቀሪ</item>
+        <item quantity="other">%1$s ቀሪ</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">1 ቀን</item>
+        <item quantity="other">%d ቀናት</item>
+    </plurals>
+    <plurals name="pref_pages">
+        <item quantity="one">1 ገጽ</item>
+        <item quantity="other">%1$s ገጾች</item>
+    </plurals>
+    <plurals name="missing_chapters">
+        <item quantity="one">የጠፋ %1$s ምዕራፍ</item>
+        <item quantity="other">የጠፋ %1$s ምዕራፎች</item>
+    </plurals>
+    <plurals name="manga_num_chapters">
+        <item quantity="one">%1$s ምዕራፍ</item>
+        <item quantity="other">%1$s ምዕራፎች</item>
+    </plurals>
+    <plurals name="download_amount">
+        <item quantity="one">ቀጣይ ምዕራፍ</item>
+        <item quantity="other">ቀጥሎ %d ምዕራፎች</item>
+    </plurals>
+    <plurals name="num_trackers">
+        <item quantity="one">%d መከታተያ</item>
+        <item quantity="other">%d መከታተያዎች</item>
+    </plurals>
+    <plurals name="missing_chapters_warning">
+        <item quantity="one">መዝለል %d ምዕራፍ፣ ወይ ምንጩ ጎድሎታል ወይ ተጣርቶ ወጥቷል።</item>
+        <item quantity="other">መዝለል %d ምዕራፎች፣ ምንጩ ጠፍቷቸዋል ወይም ተጣርተዋል።</item>
+    </plurals>
+    <plurals name="notification_new_chapters_summary">
+        <item quantity="one">ለ %d መግቢያ</item>
+        <item quantity="other">ለ %d ግቤቶች</item>
+    </plurals>
+    <plurals name="notification_chapters_generic">
+        <item quantity="one">%1$d አዲስ ምዕራፍ</item>
+        <item quantity="other">%1$d አዲስ ምዕራፎች</item>
+    </plurals>
+    <plurals name="notification_chapters_multiple_and_more">
+        <item quantity="one">ምዕራፎች %1$s እና 1 ተጨማሪ</item>
+        <item quantity="other">ምዕራፎች %1$s እና %2$d ተጨማሪ</item>
+    </plurals>
+    <plurals name="update_check_notification_ext_updates">
+        <item quantity="one">የቅጥያ ዝማኔ ይገኛል።</item>
+        <item quantity="other">%d የቅጥያ ዝማኔዎች ይገኛሉ</item>
+    </plurals>
+    <plurals name="num_repos">
+        <item quantity="one">%d መደብር</item>
+        <item quantity="other">%d መደብሮች</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.migrateTitle">
+        <item quantity="one">መሰደድ %1$d መግባት?</item>
+        <item quantity="other">መሰደድ %1$d ግቤቶች?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.copyTitle">
+        <item quantity="one">ቅዳ %1$d መግባት?</item>
+        <item quantity="other">ቅዳ %1$d ግቤቶች?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.skipText">
+        <item quantity="one">መግቢያ ተዘለለ</item>
+        <item quantity="other">%1$d ግቤቶች ተዘለዋል</item>
+    </plurals>
+    <plurals name="notification_update_error">
+        <item quantity="one">%1$d ማዘመን አልተሳካም።</item>
+        <item quantity="other">%1$d ዝማኔዎች አልተሳኩም</item>
+    </plurals>
+</resources>

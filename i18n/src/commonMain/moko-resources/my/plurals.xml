@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Additional interface strings for ROJ -->
+    <plurals name="lock_after_mins">
+        <item quantity="one">ပြီးနောက် %1$s မိနစ်</item>
+        <item quantity="other">ပြီးနောက် %1$s မိနစ်</item>
+    </plurals>
+    <plurals name="relative_time">
+        <item quantity="one">မနေ့က</item>
+        <item quantity="other">%1$d လွန်ခဲ့သောရက်များ</item>
+    </plurals>
+    <plurals name="upcoming_relative_time">
+        <item quantity="one">မနက်ဖြန်</item>
+        <item quantity="other">၌ %1$d နေ့ရက်များ</item>
+    </plurals>
+    <plurals name="num_categories">
+        <item quantity="one">%d အမျိုးအစား</item>
+        <item quantity="other">%d အမျိုးအစားများ</item>
+    </plurals>
+    <plurals name="next_unread_chapters">
+        <item quantity="one">မဖတ်ရသေးသော နောက်အခန်း</item>
+        <item quantity="other">နောက်တစ်ခု %d မဖတ်ရသေးသော အခန်းများ</item>
+    </plurals>
+    <plurals name="restore_completed_message">
+        <item quantity="one">ပြီးပါပြီ။ %1$s အတူ %2$s အမှား</item>
+        <item quantity="other">ပြီးပါပြီ။ %1$s အတူ %2$s အမှားများ</item>
+    </plurals>
+    <plurals name="download_queue_summary">
+        <item quantity="one">%1$s ကျန်</item>
+        <item quantity="other">%1$s ကျန်</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">၁ ရက်</item>
+        <item quantity="other">%d နေ့ရက်များ</item>
+    </plurals>
+    <plurals name="pref_pages">
+        <item quantity="one">စာမျက်နှာ ၁</item>
+        <item quantity="other">%1$s စာမျက်နှာများ</item>
+    </plurals>
+    <plurals name="missing_chapters">
+        <item quantity="one">ပျောက်နေသည်။ %1$s အခန်း</item>
+        <item quantity="other">ပျောက်နေသည်။ %1$s အခန်းများ</item>
+    </plurals>
+    <plurals name="manga_num_chapters">
+        <item quantity="one">%1$s အခန်း</item>
+        <item quantity="other">%1$s အခန်းများ</item>
+    </plurals>
+    <plurals name="download_amount">
+        <item quantity="one">နောက်အခန်း</item>
+        <item quantity="other">နောက်တစ်ခု %d အခန်းများ</item>
+    </plurals>
+    <plurals name="num_trackers">
+        <item quantity="one">%d ခြေရာခံပါ။</item>
+        <item quantity="other">%d ခြေရာခံသူများ</item>
+    </plurals>
+    <plurals name="missing_chapters_warning">
+        <item quantity="one">ကျော်သွားသည် %d အခန်း၊ အရင်းအမြစ်ပျောက်နေသည်ဖြစ်စေ သို့မဟုတ် ၎င်းကို စစ်ထုတ်ထားသည်။</item>
+        <item quantity="other">ကျော်သွားသည် %d အခန်းများ၊ အရင်းအမြစ်များ ပျောက်ဆုံးနေသည် သို့မဟုတ် ၎င်းတို့ကို စစ်ထုတ်ထားသည်။</item>
+    </plurals>
+    <plurals name="notification_new_chapters_summary">
+        <item quantity="one">အဘို့ %d ဝင်ခွင့်</item>
+        <item quantity="other">အဘို့ %d ထည့်သွင်းမှုများ</item>
+    </plurals>
+    <plurals name="notification_chapters_generic">
+        <item quantity="one">%1$d အခန်းသစ်</item>
+        <item quantity="other">%1$d အခန်းအသစ်များ</item>
+    </plurals>
+    <plurals name="notification_chapters_multiple_and_more">
+        <item quantity="one">အခန်းများ %1$s နှင့် နောက်ထပ် 1 ခု</item>
+        <item quantity="other">အခန်းများ %1$s နှင့် %2$d ပို</item>
+    </plurals>
+    <plurals name="update_check_notification_ext_updates">
+        <item quantity="one">တိုးချဲ့မှု အပ်ဒိတ် ရနိုင်သည်။</item>
+        <item quantity="other">%d တိုးချဲ့မှု အပ်ဒိတ်များ ရနိုင်ပါသည်။</item>
+    </plurals>
+    <plurals name="num_repos">
+        <item quantity="one">%d စတိုးဆိုင်</item>
+        <item quantity="other">%d စတိုးဆိုင်များ</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.migrateTitle">
+        <item quantity="one">ရွှေ့ပြောင်းပါ။ %1$d ဝင်ခွင့်</item>
+        <item quantity="other">ရွှေ့ပြောင်းပါ။ %1$d ထည့်သွင်းမှုများ?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.copyTitle">
+        <item quantity="one">ကော်ပီ %1$d ဝင်ခွင့်</item>
+        <item quantity="other">ကော်ပီ %1$d ထည့်သွင်းမှုများ?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.skipText">
+        <item quantity="one">ဝင်ရောက်မှုကို ကျော်သွားခဲ့သည်။</item>
+        <item quantity="other">%1$d ထည့်သွင်းမှုများကို ကျော်သွားခဲ့သည်။</item>
+    </plurals>
+    <plurals name="notification_update_error">
+        <item quantity="one">%1$d အပ်ဒိတ် မအောင်မြင်ပါ။</item>
+        <item quantity="other">%1$d အပ်ဒိတ်များ မအောင်မြင်ပါ။</item>
+    </plurals>
+</resources>

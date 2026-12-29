@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Additional interface strings for ROJ -->
+    <plurals name="lock_after_mins">
+        <item quantity="one">Piştî %1$s minute</item>
+        <item quantity="other">Piştî %1$s minutes</item>
+    </plurals>
+    <plurals name="relative_time">
+        <item quantity="one">Duh</item>
+        <item quantity="other">%1$d roj berê</item>
+    </plurals>
+    <plurals name="upcoming_relative_time">
+        <item quantity="one">Sibe</item>
+        <item quantity="other">In %1$d rojan</item>
+    </plurals>
+    <plurals name="num_categories">
+        <item quantity="one">%d kategori</item>
+        <item quantity="other">%d kategoriyan</item>
+    </plurals>
+    <plurals name="next_unread_chapters">
+        <item quantity="one">Beşa nexwendî ya paşîn</item>
+        <item quantity="other">Next %d beşên nexwendî</item>
+    </plurals>
+    <plurals name="restore_completed_message">
+        <item quantity="one">Di kirin %1$s bi %2$s error</item>
+        <item quantity="other">Di kirin %1$s bi %2$s errors</item>
+    </plurals>
+    <plurals name="download_queue_summary">
+        <item quantity="one">%1$s mayîn</item>
+        <item quantity="other">%1$s mayîn</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">1 roj</item>
+        <item quantity="other">%d rojan</item>
+    </plurals>
+    <plurals name="pref_pages">
+        <item quantity="one">1 rûpel</item>
+        <item quantity="other">%1$s rûpelan</item>
+    </plurals>
+    <plurals name="missing_chapters">
+        <item quantity="one">Missing %1$s beşa</item>
+        <item quantity="other">Missing %1$s beş</item>
+    </plurals>
+    <plurals name="manga_num_chapters">
+        <item quantity="one">%1$s beşa</item>
+        <item quantity="other">%1$s beş</item>
+    </plurals>
+    <plurals name="download_amount">
+        <item quantity="one">Beşa paşîn</item>
+        <item quantity="other">Next %d beş</item>
+    </plurals>
+    <plurals name="num_trackers">
+        <item quantity="one">%d tracker</item>
+        <item quantity="other">%d trackers</item>
+    </plurals>
+    <plurals name="missing_chapters_warning">
+        <item quantity="one">Skipping %d beş, yan jêder wenda ye yan jî hatiye fîltrekirin</item>
+        <item quantity="other">Skipping %d beş, yan jêder wenda ye yan jî hatine fîltrekirin</item>
+    </plurals>
+    <plurals name="notification_new_chapters_summary">
+        <item quantity="one">Ji bo %d têketinê</item>
+        <item quantity="other">Ji bo %d entries</item>
+    </plurals>
+    <plurals name="notification_chapters_generic">
+        <item quantity="one">%1$d beşa nû</item>
+        <item quantity="other">%1$d beşên nû</item>
+    </plurals>
+    <plurals name="notification_chapters_multiple_and_more">
+        <item quantity="one">Beşên %1$s û 1 din</item>
+        <item quantity="other">Beşên %1$s û %2$d more</item>
+    </plurals>
+    <plurals name="update_check_notification_ext_updates">
+        <item quantity="one">Nûvekirina dirêjkirinê heye</item>
+        <item quantity="other">%d nûvekirinên dirêjkirinê hene</item>
+    </plurals>
+    <plurals name="num_repos">
+        <item quantity="one">%d store</item>
+        <item quantity="other">%d dikanan</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.migrateTitle">
+        <item quantity="one">Koçkirin %1$d têketinê?</item>
+        <item quantity="other">Koçkirin %1$d têketin?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.copyTitle">
+        <item quantity="one">Kopî kirin %1$d têketinê?</item>
+        <item quantity="other">Kopî kirin %1$d têketin?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.skipText">
+        <item quantity="one">Têketinek hate paşguh kirin</item>
+        <item quantity="other">%1$d têketin hatin avêtin</item>
+    </plurals>
+    <plurals name="notification_update_error">
+        <item quantity="one">%1$d nûvekirin têk çû</item>
+        <item quantity="other">%1$d nûvekirin têk çûn</item>
+    </plurals>
+</resources>

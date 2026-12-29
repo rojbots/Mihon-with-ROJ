@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="num_categories">
+        <item quantity="one">%d श्रेणी</item>
+        <item quantity="other">%d श्रेण्या</item>
+    </plurals>
+    <plurals name="lock_after_mins">
+        <item quantity="one">1 मिनीटानंतर</item>
+        <item quantity="other">%1$s मिनीटांनंतर</item>
+    </plurals>
+
+    <!-- Additional interface strings for ROJ -->
+    <plurals name="relative_time">
+        <item quantity="one">काल</item>
+        <item quantity="other">%1$d दिवसांपूर्वी</item>
+    </plurals>
+    <plurals name="upcoming_relative_time">
+        <item quantity="one">उद्या</item>
+        <item quantity="other">मध्ये %1$d दिवस</item>
+    </plurals>
+    <plurals name="next_unread_chapters">
+        <item quantity="one">पुढचा न वाचलेला अध्याय</item>
+        <item quantity="other">पुढे %d न वाचलेले अध्याय</item>
+    </plurals>
+    <plurals name="restore_completed_message">
+        <item quantity="one">मध्ये केले %1$s सह %2$s त्रुटी</item>
+        <item quantity="other">मध्ये केले %1$s सह %2$s चुका</item>
+    </plurals>
+    <plurals name="download_queue_summary">
+        <item quantity="one">%1$s बाकी</item>
+        <item quantity="other">%1$s बाकी</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">1 दिवस</item>
+        <item quantity="other">%d दिवस</item>
+    </plurals>
+    <plurals name="pref_pages">
+        <item quantity="one">1 पृष्ठ</item>
+        <item quantity="other">%1$s पृष्ठे</item>
+    </plurals>
+    <plurals name="missing_chapters">
+        <item quantity="one">गहाळ %1$s धडा</item>
+        <item quantity="other">गहाळ %1$s अध्याय</item>
+    </plurals>
+    <plurals name="manga_num_chapters">
+        <item quantity="one">%1$s धडा</item>
+        <item quantity="other">%1$s अध्याय</item>
+    </plurals>
+    <plurals name="download_amount">
+        <item quantity="one">पुढचा अध्याय</item>
+        <item quantity="other">पुढे %d अध्याय</item>
+    </plurals>
+    <plurals name="num_trackers">
+        <item quantity="one">%d ट्रॅकर</item>
+        <item quantity="other">%d ट्रॅकर्स</item>
+    </plurals>
+    <plurals name="missing_chapters_warning">
+        <item quantity="one">वगळणे %d धडा, एकतर स्त्रोत गहाळ आहे किंवा ते फिल्टर केले गेले आहे</item>
+        <item quantity="other">वगळणे %d अध्याय, एकतर स्त्रोत गहाळ आहे किंवा ते फिल्टर केले गेले आहेत</item>
+    </plurals>
+    <plurals name="notification_new_chapters_summary">
+        <item quantity="one">साठी %d प्रवेश</item>
+        <item quantity="other">साठी %d नोंदी</item>
+    </plurals>
+    <plurals name="notification_chapters_generic">
+        <item quantity="one">%1$d नवीन अध्याय</item>
+        <item quantity="other">%1$d नवीन अध्याय</item>
+    </plurals>
+    <plurals name="notification_chapters_multiple_and_more">
+        <item quantity="one">अध्याय %1$s आणि आणखी 1</item>
+        <item quantity="other">अध्याय %1$s आणि %2$d अधिक</item>
+    </plurals>
+    <plurals name="update_check_notification_ext_updates">
+        <item quantity="one">विस्तार अद्यतन उपलब्ध</item>
+        <item quantity="other">%d विस्तार अद्यतने उपलब्ध</item>
+    </plurals>
+    <plurals name="num_repos">
+        <item quantity="one">%d स्टोअर</item>
+        <item quantity="other">%d स्टोअर्स</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.migrateTitle">
+        <item quantity="one">स्थलांतर %1$d प्रवेश?</item>
+        <item quantity="other">स्थलांतर %1$d नोंदी?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.copyTitle">
+        <item quantity="one">कॉपी करा %1$d प्रवेश?</item>
+        <item quantity="other">कॉपी करा %1$d नोंदी?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.skipText">
+        <item quantity="one">एक प्रवेश वगळला होता</item>
+        <item quantity="other">%1$d नोंदी वगळल्या गेल्या</item>
+    </plurals>
+    <plurals name="notification_update_error">
+        <item quantity="one">%1$d अद्यतन अयशस्वी</item>
+        <item quantity="other">%1$d अद्यतने अयशस्वी</item>
+    </plurals>
+</resources>

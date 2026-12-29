@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="num_categories">
+        <item quantity="one">%d Kategoriya</item>
+        <item quantity="other">%d Mga kategoriya</item>
+    </plurals>
+    <plurals name="lock_after_mins">
+        <item quantity="one">Human sa %1$s ka minuto</item>
+        <item quantity="other">Human sa %1$s ka minuto</item>
+    </plurals>
+    <plurals name="relative_time">
+        <item quantity="one">Kagahapon</item>
+        <item quantity="other">%1$d ka adlaw ang milabay</item>
+    </plurals>
+    <plurals name="restore_completed_message">
+        <item quantity="one">Nabuhat sa %1$s nga adunay %2$s nga sayup</item>
+        <item quantity="other">Nabuhat sa %1$s nga adunay %2$s nga mga sayop</item>
+    </plurals>
+    <plurals name="download_queue_summary">
+        <item quantity="one">%1$s ang nahibilin</item>
+        <item quantity="other">%1$s ang nahibilin</item>
+    </plurals>
+    <plurals name="upcoming_relative_time">
+        <item quantity="one">Ugma</item>
+        <item quantity="other">Sa %1$d ka adlaw</item>
+    </plurals>
+
+    <!-- Additional interface strings for ROJ -->
+    <plurals name="next_unread_chapters">
+        <item quantity="one">Sunod nga wala pa mabasa nga kapitulo</item>
+        <item quantity="other">Sunod %d wala pa mabasa nga mga kapitulo</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">1 ka adlaw</item>
+        <item quantity="other">%d mga adlaw</item>
+    </plurals>
+    <plurals name="pref_pages">
+        <item quantity="one">1 panid</item>
+        <item quantity="other">%1$s mga panid</item>
+    </plurals>
+    <plurals name="missing_chapters">
+        <item quantity="one">Nawala %1$s kapitulo</item>
+        <item quantity="other">Nawala %1$s mga kapitulo</item>
+    </plurals>
+    <plurals name="manga_num_chapters">
+        <item quantity="one">%1$s kapitulo</item>
+        <item quantity="other">%1$s mga kapitulo</item>
+    </plurals>
+    <plurals name="download_amount">
+        <item quantity="one">Sunod nga kapitulo</item>
+        <item quantity="other">Sunod %d mga kapitulo</item>
+    </plurals>
+    <plurals name="num_trackers">
+        <item quantity="one">%d tracker</item>
+        <item quantity="other">%d mga tracker</item>
+    </plurals>
+    <plurals name="missing_chapters_warning">
+        <item quantity="one">Paglaktaw %d kapitulo, bisan ang tinubdan wala kini o kini gisala</item>
+        <item quantity="other">Paglaktaw %d mga kapitulo, bisan ang tinubdan wala kanila o sila nasala</item>
+    </plurals>
+    <plurals name="notification_new_chapters_summary">
+        <item quantity="one">Kay %d pagsulod</item>
+        <item quantity="other">Kay %d entries</item>
+    </plurals>
+    <plurals name="notification_chapters_generic">
+        <item quantity="one">%1$d bag-ong kapitulo</item>
+        <item quantity="other">%1$d bag-ong mga kapitulo</item>
+    </plurals>
+    <plurals name="notification_chapters_multiple_and_more">
+        <item quantity="one">Mga kapitulo %1$s ug 1 pa</item>
+        <item quantity="other">Mga kapitulo %1$s ug %2$d labaw pa</item>
+    </plurals>
+    <plurals name="update_check_notification_ext_updates">
+        <item quantity="one">Magamit ang pag-update sa extension</item>
+        <item quantity="other">%d magamit ang mga update sa extension</item>
+    </plurals>
+    <plurals name="num_repos">
+        <item quantity="one">%d tindahan</item>
+        <item quantity="other">%d mga tindahan</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.migrateTitle">
+        <item quantity="one">Paglalin %1$d entry?</item>
+        <item quantity="other">Paglalin %1$d entries?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.copyTitle">
+        <item quantity="one">Kopyaha %1$d entry?</item>
+        <item quantity="other">Kopyaha %1$d entries?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.skipText">
+        <item quantity="one">Usa ka entry ang gilaktawan</item>
+        <item quantity="other">%1$d gilaktawan ang mga entry</item>
+    </plurals>
+    <plurals name="notification_update_error">
+        <item quantity="one">%1$d napakyas ang pag-update</item>
+        <item quantity="other">%1$d napakyas ang mga update</item>
+    </plurals>
+</resources>

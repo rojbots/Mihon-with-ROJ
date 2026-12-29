@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="lock_after_mins">
+        <item quantity="one">1 ನಿಮಿಷದ ನಂತರ</item>
+        <item quantity="other">%1$s ನಿಮಿಷಗಳ ನಂತರ</item>
+    </plurals>
+    <plurals name="restore_completed_message">
+        <item quantity="one">%2$s ದೋಷದೊಂದಿಗೆ %1$s ನಲ್ಲಿ ಮುಗಿದಿದೆ</item>
+        <item quantity="other">%2$s ದೋಷಗಳೊಂದಿಗೆ %1$s ನಲ್ಲಿ ಮುಗಿದಿದೆ</item>
+    </plurals>
+    <plurals name="num_categories">
+        <item quantity="one">%d ವರ್ಗ</item>
+        <item quantity="other">%d ವರ್ಗಗಳು</item>
+    </plurals>
+    <plurals name="update_check_notification_ext_updates">
+        <item quantity="one">ವಿಸ್ತರಣೆ ನವೀಕರಣ ಲಭ್ಯವಿದೆ</item>
+        <item quantity="other">%d ವಿಸ್ತರಣೆ ನವೀಕರಣಗಳು ಲಭ್ಯವಿದೆ</item>
+    </plurals>
+    <plurals name="notification_chapters_multiple_and_more">
+        <item quantity="one">ಅಧ್ಯಾಯಗಳು %1$s ಮತ್ತು 1 ಹೆಚ್ಚು</item>
+        <item quantity="other">ಅಧ್ಯಾಯಗಳು %1$s ಮತ್ತು %2$d ಹೆಚ್ಚು</item>
+    </plurals>
+    <plurals name="notification_chapters_generic">
+        <item quantity="one">1 ಹೊಸ ಅಧ್ಯಾಯ</item>
+        <item quantity="other">%1$d ಹೊಸ ಅಧ್ಯಾಯಗಳು</item>
+    </plurals>
+    <plurals name="notification_new_chapters_summary">
+        <item quantity="one">1 ಶೀರ್ಷಿಕೆಗಾಗಿ</item>
+        <item quantity="other">%d ಶೀರ್ಷಿಕೆಗಳಿಗಾಗಿ</item>
+    </plurals>
+    <plurals name="download_queue_summary">
+        <item quantity="one">1 ಉಳಿದಿದೆ</item>
+        <item quantity="other">%1$s ಉಳಿದಿದೆ</item>
+    </plurals>
+    <plurals name="manga_num_chapters">
+        <item quantity="one">1 ಚಾಪ್ಟರ್</item>
+        <item quantity="other">%1$s ಚಾಪ್ಟರಗಳು</item>
+    </plurals>
+    <plurals name="num_trackers">
+        <item quantity="one">1 ಟ್ರಾಕರ್</item>
+        <item quantity="other">%d ಟ್ರಾಕರ್ ಗಳು</item>
+    </plurals>
+    <plurals name="missing_chapters_warning">
+        <item quantity="one">1 ಅಧ್ಯಾಯ ಕಾಣೆಯಾಗಿದೆ</item>
+        <item quantity="other">%d ಅಧ್ಯಾಯ ಕಾಣೆಯಾಗಿವೆ</item>
+    </plurals>
+
+    <!-- Additional interface strings for ROJ -->
+    <plurals name="relative_time">
+        <item quantity="one">ನಿನ್ನೆ</item>
+        <item quantity="other">%1$d ದಿನಗಳ ಹಿಂದೆ</item>
+    </plurals>
+    <plurals name="upcoming_relative_time">
+        <item quantity="one">ನಾಳೆ</item>
+        <item quantity="other">ರಲ್ಲಿ %1$d ದಿನಗಳು</item>
+    </plurals>
+    <plurals name="next_unread_chapters">
+        <item quantity="one">ಮುಂದಿನ ಓದದಿರುವ ಅಧ್ಯಾಯ</item>
+        <item quantity="other">ಮುಂದೆ %d ಓದದ ಅಧ್ಯಾಯಗಳು</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">1 ದಿನ</item>
+        <item quantity="other">%d ದಿನಗಳು</item>
+    </plurals>
+    <plurals name="pref_pages">
+        <item quantity="one">1 ಪುಟ</item>
+        <item quantity="other">%1$s ಪುಟಗಳು</item>
+    </plurals>
+    <plurals name="missing_chapters">
+        <item quantity="one">ಕಾಣೆಯಾಗಿದೆ %1$s ಅಧ್ಯಾಯ</item>
+        <item quantity="other">ಕಾಣೆಯಾಗಿದೆ %1$s ಅಧ್ಯಾಯಗಳು</item>
+    </plurals>
+    <plurals name="download_amount">
+        <item quantity="one">ಮುಂದಿನ ಅಧ್ಯಾಯ</item>
+        <item quantity="other">ಮುಂದೆ %d ಅಧ್ಯಾಯಗಳು</item>
+    </plurals>
+    <plurals name="num_repos">
+        <item quantity="one">%d ಅಂಗಡಿ</item>
+        <item quantity="other">%d ಅಂಗಡಿಗಳು</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.migrateTitle">
+        <item quantity="one">ವಲಸೆ %1$d ಪ್ರವೇಶ?</item>
+        <item quantity="other">ವಲಸೆ %1$d ನಮೂದುಗಳು?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.copyTitle">
+        <item quantity="one">ನಕಲು ಮಾಡಿ %1$d ಪ್ರವೇಶ?</item>
+        <item quantity="other">ನಕಲು ಮಾಡಿ %1$d ನಮೂದುಗಳು?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.skipText">
+        <item quantity="one">ಒಂದು ಪ್ರವೇಶವನ್ನು ಬಿಟ್ಟುಬಿಡಲಾಗಿದೆ</item>
+        <item quantity="other">%1$d ನಮೂದುಗಳನ್ನು ಬಿಟ್ಟುಬಿಡಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="notification_update_error">
+        <item quantity="one">%1$d ನವೀಕರಣ ವಿಫಲವಾಗಿದೆ</item>
+        <item quantity="other">%1$d ನವೀಕರಣಗಳು ವಿಫಲವಾಗಿವೆ</item>
+    </plurals>
+</resources>

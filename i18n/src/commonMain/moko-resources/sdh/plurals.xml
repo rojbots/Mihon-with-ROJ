@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="lock_after_mins">
+        <item quantity="one">پاش 1 خولەک</item>
+        <item quantity="other">پاش %1$s خولەک</item>
+    </plurals>
+    <plurals name="relative_time">
+        <item quantity="one">دوێنێ</item>
+        <item quantity="other">%1$d ڕۆژ پێش ئێستا</item>
+    </plurals>
+
+    <!-- Additional interface strings for ROJ -->
+    <plurals name="upcoming_relative_time">
+        <item quantity="one">سبەی</item>
+        <item quantity="other">لە %1$d ڕۆژان</item>
+    </plurals>
+    <plurals name="num_categories">
+        <item quantity="one">%d پۆل</item>
+        <item quantity="other">%d پۆلەکان</item>
+    </plurals>
+    <plurals name="next_unread_chapters">
+        <item quantity="one">بابەتی نەخوێندراوی داهاتوو</item>
+        <item quantity="other">دواتر %d بابەتی نەخوێندراو</item>
+    </plurals>
+    <plurals name="restore_completed_message">
+        <item quantity="one">لە... %1$s لەگەڵ %2$s هەڵە</item>
+        <item quantity="other">لە... %1$s لەگەڵ %2$s هەڵەکان</item>
+    </plurals>
+    <plurals name="download_queue_summary">
+        <item quantity="one">%1$s ماوەتەوە</item>
+        <item quantity="other">%1$s ماوەتەوە</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">1 ڕۆژ</item>
+        <item quantity="other">%d ڕۆژان</item>
+    </plurals>
+    <plurals name="pref_pages">
+        <item quantity="one">1 لاپەڕە</item>
+        <item quantity="other">%1$s لاپەڕەکان</item>
+    </plurals>
+    <plurals name="missing_chapters">
+        <item quantity="one">بێسەروشوێنە %1$s بابەتی</item>
+        <item quantity="other">بێسەروشوێنە %1$s بابەتەکان</item>
+    </plurals>
+    <plurals name="manga_num_chapters">
+        <item quantity="one">%1$s بابەتی</item>
+        <item quantity="other">%1$s بابەتەکان</item>
+    </plurals>
+    <plurals name="download_amount">
+        <item quantity="one">بابەتی داهاتوو</item>
+        <item quantity="other">دواتر %d بابەتەکان</item>
+    </plurals>
+    <plurals name="num_trackers">
+        <item quantity="one">%d شوێنپێهەڵگر</item>
+        <item quantity="other">%d شوێنپێهەڵگرەکان</item>
+    </plurals>
+    <plurals name="missing_chapters_warning">
+        <item quantity="one">پەڕینەوە %d بابەتی، یان سەرچاوەکە لەدەستی داوە یان فلتەر کراوە</item>
+        <item quantity="other">پەڕینەوە %d بابەتەکان، یان سەرچاوەکەیان لەدەستداوە یان فلتەر کراون</item>
+    </plurals>
+    <plurals name="notification_new_chapters_summary">
+        <item quantity="one">بۆ... %d هاتنە ژوورەوە</item>
+        <item quantity="other">بۆ... %d هاتنە ژوورەوەکان</item>
+    </plurals>
+    <plurals name="notification_chapters_generic">
+        <item quantity="one">%1$d بابەتی نوێ</item>
+        <item quantity="other">%1$d بابەتی نوێ</item>
+    </plurals>
+    <plurals name="notification_chapters_multiple_and_more">
+        <item quantity="one">بابەتەکان %1$s و 1 کەسی تر</item>
+        <item quantity="other">بابەتەکان %1$s و %2$d زیاتر</item>
+    </plurals>
+    <plurals name="update_check_notification_ext_updates">
+        <item quantity="one">نوێکردنەوەی درێژکراوە بەردەستە</item>
+        <item quantity="other">%d نوێکارییەکانی درێژکراوە بەردەستە</item>
+    </plurals>
+    <plurals name="num_repos">
+        <item quantity="one">%d فرۆشگا</item>
+        <item quantity="other">%d فرۆشگاکان</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.migrateTitle">
+        <item quantity="one">کۆچ بکە %1$d هاتنە ژوورەوە؟</item>
+        <item quantity="other">کۆچ بکە %1$d هاتنە ژوورەوە؟</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.copyTitle">
+        <item quantity="one">کۆپی بکە %1$d هاتنە ژوورەوە؟</item>
+        <item quantity="other">کۆپی بکە %1$d هاتنە ژوورەوە؟</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.skipText">
+        <item quantity="one">بەشداریکردنێک بەجێهێڵدرا</item>
+        <item quantity="other">%1$d بەشدارییەکان بەجێهێڵران</item>
+    </plurals>
+    <plurals name="notification_update_error">
+        <item quantity="one">%1$d نوێکردنەوە شکستی هێنا</item>
+        <item quantity="other">%1$d نوێکردنەوەکان شکستیان هێنا</item>
+    </plurals>
+</resources>

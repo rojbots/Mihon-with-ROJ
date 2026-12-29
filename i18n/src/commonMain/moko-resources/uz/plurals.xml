@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="num_categories">
+        <item quantity="one">%d toifa</item>
+        <item quantity="other">%d toifa</item>
+    </plurals>
+    <plurals name="relative_time">
+        <item quantity="one">Kecha</item>
+        <item quantity="other">%1$d kun oldin</item>
+    </plurals>
+    <plurals name="lock_after_mins">
+        <item quantity="one">%1$s daqiqadan so\'ng</item>
+        <item quantity="other">%1$s daqiqadan so\'ng</item>
+    </plurals>
+
+    <!-- Additional interface strings for ROJ -->
+    <plurals name="upcoming_relative_time">
+        <item quantity="one">Ertaga</item>
+        <item quantity="other">In %1$d kunlar</item>
+    </plurals>
+    <plurals name="next_unread_chapters">
+        <item quantity="one">Keyingi o’qilmagan bob</item>
+        <item quantity="other">Keyingisi %d o’qilmagan bo’limlar</item>
+    </plurals>
+    <plurals name="restore_completed_message">
+        <item quantity="one">Bajarildi %1$s bilan %2$s xato</item>
+        <item quantity="other">Bajarildi %1$s bilan %2$s xatolar</item>
+    </plurals>
+    <plurals name="download_queue_summary">
+        <item quantity="one">%1$s qolgan</item>
+        <item quantity="other">%1$s qolgan</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">1 kun</item>
+        <item quantity="other">%d kunlar</item>
+    </plurals>
+    <plurals name="pref_pages">
+        <item quantity="one">1 sahifa</item>
+        <item quantity="other">%1$s sahifalar</item>
+    </plurals>
+    <plurals name="missing_chapters">
+        <item quantity="one">Yo’qolgan %1$s bob</item>
+        <item quantity="other">Yo’qolgan %1$s boblar</item>
+    </plurals>
+    <plurals name="manga_num_chapters">
+        <item quantity="one">%1$s bob</item>
+        <item quantity="other">%1$s boblar</item>
+    </plurals>
+    <plurals name="download_amount">
+        <item quantity="one">Keyingi bob</item>
+        <item quantity="other">Keyingisi %d boblar</item>
+    </plurals>
+    <plurals name="num_trackers">
+        <item quantity="one">%d kuzatuvchi</item>
+        <item quantity="other">%d kuzatuvchilar</item>
+    </plurals>
+    <plurals name="missing_chapters_warning">
+        <item quantity="one">Oʻtkazib yuborish %d bob, yo manbada yo’q yoki u filtrlangan</item>
+        <item quantity="other">Oʻtkazib yuborish %d boblar, yo manbada yo’q yoki ular filtrlangan</item>
+    </plurals>
+    <plurals name="notification_new_chapters_summary">
+        <item quantity="one">uchun %d kirish</item>
+        <item quantity="other">uchun %d yozuvlar</item>
+    </plurals>
+    <plurals name="notification_chapters_generic">
+        <item quantity="one">%1$d yangi bob</item>
+        <item quantity="other">%1$d yangi boblar</item>
+    </plurals>
+    <plurals name="notification_chapters_multiple_and_more">
+        <item quantity="one">Boblar %1$s va yana 1 ta</item>
+        <item quantity="other">Boblar %1$s va %2$d ko’proq</item>
+    </plurals>
+    <plurals name="update_check_notification_ext_updates">
+        <item quantity="one">Kengaytma yangilanishi mavjud</item>
+        <item quantity="other">%d kengaytmali yangilanishlar mavjud</item>
+    </plurals>
+    <plurals name="num_repos">
+        <item quantity="one">%d do’kon</item>
+        <item quantity="other">%d do’konlar</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.migrateTitle">
+        <item quantity="one">Migratsiya %1$d kirish?</item>
+        <item quantity="other">Migratsiya %1$d yozuvlar?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.copyTitle">
+        <item quantity="one">Nusxalash %1$d kirish?</item>
+        <item quantity="other">Nusxalash %1$d yozuvlar?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.skipText">
+        <item quantity="one">Bir yozuv o’tkazib yuborildi</item>
+        <item quantity="other">%1$d yozuvlar o’tkazib yuborildi</item>
+    </plurals>
+    <plurals name="notification_update_error">
+        <item quantity="one">%1$d yangilash amalga oshmadi</item>
+        <item quantity="other">%1$d yangilanishlar muvaffaqiyatsiz tugadi</item>
+    </plurals>
+</resources>

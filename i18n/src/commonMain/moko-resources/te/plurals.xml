@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="lock_after_mins">
+        <item quantity="one">ఒక నిమిషము తరువాత</item>
+        <item quantity="other">%1$s నిమిషముల తరువాత</item>
+    </plurals>
+
+    <!-- Additional interface strings for ROJ -->
+    <plurals name="relative_time">
+        <item quantity="one">నిన్న</item>
+        <item quantity="other">%1$d రోజుల క్రితం</item>
+    </plurals>
+    <plurals name="upcoming_relative_time">
+        <item quantity="one">రేపు</item>
+        <item quantity="other">లో %1$d రోజులు</item>
+    </plurals>
+    <plurals name="num_categories">
+        <item quantity="one">%d వర్గం</item>
+        <item quantity="other">%d వర్గాలు</item>
+    </plurals>
+    <plurals name="next_unread_chapters">
+        <item quantity="one">తదుపరి చదవని అధ్యాయం</item>
+        <item quantity="other">తదుపరి %d చదవని అధ్యాయాలు</item>
+    </plurals>
+    <plurals name="restore_completed_message">
+        <item quantity="one">పూర్తయింది %1$s తో %2$s లోపం</item>
+        <item quantity="other">పూర్తయింది %1$s తో %2$s లోపాలు</item>
+    </plurals>
+    <plurals name="download_queue_summary">
+        <item quantity="one">%1$s మిగిలి ఉంది</item>
+        <item quantity="other">%1$s మిగిలి ఉంది</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">1 రోజు</item>
+        <item quantity="other">%d రోజులు</item>
+    </plurals>
+    <plurals name="pref_pages">
+        <item quantity="one">1 పేజీ</item>
+        <item quantity="other">%1$s పేజీలు</item>
+    </plurals>
+    <plurals name="missing_chapters">
+        <item quantity="one">తప్పిపోయింది %1$s అధ్యాయం</item>
+        <item quantity="other">తప్పిపోయింది %1$s అధ్యాయాలు</item>
+    </plurals>
+    <plurals name="manga_num_chapters">
+        <item quantity="one">%1$s అధ్యాయం</item>
+        <item quantity="other">%1$s అధ్యాయాలు</item>
+    </plurals>
+    <plurals name="download_amount">
+        <item quantity="one">తదుపరి అధ్యాయం</item>
+        <item quantity="other">తదుపరి %d అధ్యాయాలు</item>
+    </plurals>
+    <plurals name="num_trackers">
+        <item quantity="one">%d ట్రాకర్</item>
+        <item quantity="other">%d ట్రాకర్లు</item>
+    </plurals>
+    <plurals name="missing_chapters_warning">
+        <item quantity="one">దాటవేయడం %d అధ్యాయం, మూలం అది లేదు లేదా అది ఫిల్టర్ చేయబడింది</item>
+        <item quantity="other">దాటవేయడం %d అధ్యాయాలు, వాటిని మూలం లేదు లేదా అవి ఫిల్టర్ చేయబడ్డాయి</item>
+    </plurals>
+    <plurals name="notification_new_chapters_summary">
+        <item quantity="one">కోసం %d ప్రవేశం</item>
+        <item quantity="other">కోసం %d ఎంట్రీలు</item>
+    </plurals>
+    <plurals name="notification_chapters_generic">
+        <item quantity="one">%1$d కొత్త అధ్యాయం</item>
+        <item quantity="other">%1$d కొత్త అధ్యాయాలు</item>
+    </plurals>
+    <plurals name="notification_chapters_multiple_and_more">
+        <item quantity="one">అధ్యాయాలు %1$s మరియు మరో 1</item>
+        <item quantity="other">అధ్యాయాలు %1$s మరియు %2$d మరింత</item>
+    </plurals>
+    <plurals name="update_check_notification_ext_updates">
+        <item quantity="one">పొడిగింపు నవీకరణ అందుబాటులో ఉంది</item>
+        <item quantity="other">%d పొడిగింపు నవీకరణలు అందుబాటులో ఉన్నాయి</item>
+    </plurals>
+    <plurals name="num_repos">
+        <item quantity="one">%d స్టోర్</item>
+        <item quantity="other">%d దుకాణాలు</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.migrateTitle">
+        <item quantity="one">వలస వెళ్ళు %1$d ప్రవేశమా?</item>
+        <item quantity="other">వలస వెళ్ళు %1$d ఎంట్రీలు?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.copyTitle">
+        <item quantity="one">కాపీ చేయండి %1$d ప్రవేశమా?</item>
+        <item quantity="other">కాపీ చేయండి %1$d ఎంట్రీలు?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.skipText">
+        <item quantity="one">ఒక ప్రవేశం దాటవేయబడింది</item>
+        <item quantity="other">%1$d ఎంట్రీలు దాటవేయబడ్డాయి</item>
+    </plurals>
+    <plurals name="notification_update_error">
+        <item quantity="one">%1$d నవీకరణ విఫలమైంది</item>
+        <item quantity="other">%1$d నవీకరణలు విఫలమయ్యాయి</item>
+    </plurals>
+</resources>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="num_categories">
+        <item quantity="other">%d бөлөхтөр</item>
+    </plurals>
+    <plurals name="lock_after_mins">
+        <item quantity="other">%1$s мүнүүтэ кэннэ</item>
+    </plurals>
+    <plurals name="restore_completed_message">
+        <item quantity="other">Туолла %1$sҕа %2$s сыаһалаах</item>
+    </plurals>
+    <plurals name="download_queue_summary">
+        <item quantity="other">%1$s хаалла</item>
+    </plurals>
+    <plurals name="manga_num_chapters">
+        <item quantity="other">%1$s түһүмэх</item>
+    </plurals>
+    <plurals name="num_trackers">
+        <item quantity="other">%d трэкэр</item>
+    </plurals>
+    <plurals name="missing_chapters_warning">
+        <item quantity="other">Манна %d түһүмэх суох</item>
+    </plurals>
+
+    <!-- Additional interface strings for ROJ -->
+    <plurals name="relative_time">
+        <item quantity="one">Бэҕэһээ</item>
+        <item quantity="other">%1$d 3 хонук анараа өттүгэр</item>
+    </plurals>
+    <plurals name="upcoming_relative_time">
+        <item quantity="one">Сарсын</item>
+        <item quantity="other">В %1$d күн</item>
+    </plurals>
+    <plurals name="next_unread_chapters">
+        <item quantity="one">Кэлэр аахыллыбатах чааһа</item>
+        <item quantity="other">Салгыы %d аахыллыбатах чаастар</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">1 күн</item>
+        <item quantity="other">%d күн</item>
+    </plurals>
+    <plurals name="pref_pages">
+        <item quantity="one">1 страница</item>
+        <item quantity="other">%1$s страницалар</item>
+    </plurals>
+    <plurals name="missing_chapters">
+        <item quantity="one">Сүтүк %1$s чааһа</item>
+        <item quantity="other">Сүтүк %1$s чаастар</item>
+    </plurals>
+    <plurals name="download_amount">
+        <item quantity="one">Кэлэр чааһа</item>
+        <item quantity="other">Салгыы %d чаастар</item>
+    </plurals>
+    <plurals name="notification_new_chapters_summary">
+        <item quantity="one">Для %d киирии</item>
+        <item quantity="other">Для %d киириилэр</item>
+    </plurals>
+    <plurals name="notification_chapters_generic">
+        <item quantity="one">%1$d саҥа чааһа</item>
+        <item quantity="other">%1$d саҥа чаастар</item>
+    </plurals>
+    <plurals name="notification_chapters_multiple_and_more">
+        <item quantity="one">Чаастар %1$s уонна өссө 1</item>
+        <item quantity="other">Чаастар %1$s уонна %2$d өссө</item>
+    </plurals>
+    <plurals name="update_check_notification_ext_updates">
+        <item quantity="one">Кэҥэтии саҥардыыта баар</item>
+        <item quantity="other">%d кэҥэтии саҥардыыта баар</item>
+    </plurals>
+    <plurals name="num_repos">
+        <item quantity="one">%d маҕаһыын</item>
+        <item quantity="other">%d маҕаһыыннар</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.migrateTitle">
+        <item quantity="one">Көһүү %1$d киирии?</item>
+        <item quantity="other">Көһүү %1$d киириилэр?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.copyTitle">
+        <item quantity="one">Копия %1$d киирии?</item>
+        <item quantity="other">Копия %1$d киириилэр?</item>
+    </plurals>
+    <plurals name="migrationListScreen.migrateDialog.skipText">
+        <item quantity="one">Биир суруйуу умнулунна</item>
+        <item quantity="other">%1$d суруйуулар көтүллүбүттэрэ</item>
+    </plurals>
+    <plurals name="notification_update_error">
+        <item quantity="one">%1$d саҥардыы табыллыбата</item>
+        <item quantity="other">%1$d саҥардыылар табыллыбатахтара</item>
+    </plurals>
+</resources>
